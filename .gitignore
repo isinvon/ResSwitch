@@ -1,0 +1,12 @@
+# 编译产物
+*.exe
+bin/
+obj/
+
+# 运行时生成
+ResSwitch.ini
+ResSwitch-modes.txt
+ResSwitch-error.txt
+
+# 发布压缩包
+*.zip
